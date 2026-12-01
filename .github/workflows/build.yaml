@@ -44,6 +44,8 @@ permissions:
 
 jobs:
     build:
+        # This fork tests against a local FanControl installation.
+        if: github.repository != 'fidiiioo/FanControl.LianLi'
         runs-on: windows-latest
         # Build and test ALL THREE shipped variants: the standard DLL, the ARGB DLL,
         # and the Lighting DLL.

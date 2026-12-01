@@ -23,7 +23,7 @@
     <!-- The host supplies FanControl.Plugins at runtime; we only compile against it.
          Private=false keeps it out of our build output so we never ship the host's DLL. -->
     <Reference Include="FanControl.Plugins">
-      <HintPath>dlls\FanControl.Plugins.dll</HintPath>
+      <HintPath>$(FanControlPluginsPath)</HintPath>
       <Private>false</Private>
     </Reference>
   </ItemGroup>

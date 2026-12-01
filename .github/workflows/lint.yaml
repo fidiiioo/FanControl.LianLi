@@ -16,6 +16,8 @@ permissions:
 
 jobs:
     format:
+        # .NET formatting resolves the plugin contract from a local FanControl installation.
+        if: github.repository != 'fidiiioo/FanControl.LianLi'
         # dotnet format gives the same result on every platform for this netstandard2.0 and
         # net8.0 code, so it runs on Linux, which starts faster than a Windows runner. The
         # working tree is LF on every platform (.gitattributes).

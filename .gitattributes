@@ -10,7 +10,4 @@
 *.ico binary
 *.zip binary
 
-# The XML doc that ships beside the SDK reference DLL is binary-ish; keep verbatim.
-src/FanControl.LianLi/dlls/FanControl.Plugins.xml -text
-
 *.sln merge=union
