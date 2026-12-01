@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in improving FanControl.LianLi. This is a small project; issues and pull requests are welcome.
+This guide covers building and testing the fork. For contributions to the original plugin, see the [upstream contributor guide](https://github.com/lewisgibson/FanControl.LianLi/blob/main/CONTRIBUTING.md).
 
 ## Prerequisites
 
