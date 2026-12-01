@@ -1,13 +1,16 @@
 Third-Party Notices
 ===================
 
-FanControl.LianLi is licensed under the MIT License (see LICENSE).
+The FanControl.LianLi plugin source is licensed under the MIT License (see LICENSE).
 
-The plugin ships as a single DLL and contains no third-party components. It
-reaches the controllers through Windows' own hid.dll, winusb.dll, cfgmgr32.dll
-and kernel32.dll, and it compiles against FanControl.Plugins.dll, the host's
-plugin contract, which every FanControl install provides and this plugin does
-not redistribute.
+The plugin builds as a single DLL. Windows supplies hid.dll, winusb.dll,
+cfgmgr32.dll and kernel32.dll. FanControl supplies FanControl.Plugins.dll, its
+plugin contract. The FanControl application and contract have a separate license:
+https://github.com/Rem0o/FanControl.Releases/blob/master/LICENSE
+
+See docs/protocol.md for the upstream protocol acknowledgements, including
+uni-sync and the original FanControl.LianLi plugin by Cameron Halter, liquidctl,
+and observations from L-Connect.
 
 The tools used to build and test the plugin (the .NET SDK, xUnit and coverlet)
 are not part of what it ships.

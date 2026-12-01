@@ -38,7 +38,7 @@
     <!-- The plugin references this with Private=false so it never flows transitively.
          Tests instantiate the host contract types, so reference it (copy-local) here. -->
     <Reference Include="FanControl.Plugins">
-      <HintPath>..\..\src\FanControl.LianLi\dlls\FanControl.Plugins.dll</HintPath>
+      <HintPath>$(FanControlPluginsPath)</HintPath>
     </Reference>
   </ItemGroup>
 
