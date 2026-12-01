@@ -5,6 +5,7 @@ Thanks for your interest in improving FanControl.LianLi. This is a small project
 ## Prerequisites
 
 - The .NET 9 SDK on Windows (the plugin targets `netstandard2.0`; the test project targets `net8.0`).
+- A local FanControl installation. Set `FanControlPluginsPath` to the full path of `FanControl.Plugins.dll` before running .NET commands. The [build reference notes](src/FanControl.LianLi/dlls/README.md) explain where to find it.
 - A real Lian Li Uni controller is needed to verify hardware behavior, but the build, tests, and most logic can be developed without one (the HID layer is behind an interface that the tests fake).
 
 ## Build and test
@@ -42,6 +43,6 @@ See [docs/architecture.md](docs/architecture.md) for the layering, and [docs/pro
 
 1. Fork and create a branch.
 2. Make your change with tests, and run `./build.ps1` until it is green.
-3. Open a PR. The template has a short checklist; CI runs build, lint, and a security scan on every PR.
+3. Open a PR and record the local checks. The fork runs hosted checks that can run without the FanControl assembly.
 
 By contributing, you agree your contributions are licensed under the project's [MIT license](LICENSE).

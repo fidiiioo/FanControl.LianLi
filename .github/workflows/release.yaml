@@ -1,6 +1,6 @@
 name: Release
 
-# Every push to main that changes what ships builds all three plugin variants (standard,
+# In the upstream repository, each push to main that changes what ships builds all three plugin variants (standard,
 # ARGB and Lighting), bumps the semver to 1.1.<run_number> and publishes a versioned GitHub
 # release with a zip per variant. A push that changes only the docs, the tests or CI
 # publishes nothing; to release a change to this workflow's packaging alone, run it by
@@ -40,6 +40,7 @@ concurrency:
 
 jobs:
     release:
+        if: github.repository == 'lewisgibson/FanControl.LianLi'
         runs-on: windows-latest
         # Windows runners default to PowerShell; force bash so the version and
         # packaging steps behave the same as a local WSL build.
