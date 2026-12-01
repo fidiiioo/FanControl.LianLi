@@ -14,3 +14,4 @@ logs/
 !.env.example
 .worktrees/
 .claude/*.lock
+/src/FanControl.LianLi/dlls/FanControl.Plugins.*

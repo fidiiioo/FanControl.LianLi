@@ -1,4 +1,10 @@
 <Project>
+  <Target Name="RequireFanControlPluginContract"
+          BeforeTargets="ResolveAssemblyReferences"
+          Condition="'$(DesignTimeBuild)' != 'true' and !Exists('$(FanControlPluginsPath)')">
+    <Error Text="Set FanControlPluginsPath to the full path of FanControl.Plugins.dll from your FanControl installation." />
+  </Target>
+
   <!-- ARGB build variant. `dotnet build -p:EnableArgb=true` defines the ENABLE_ARGB
        compile symbol, which compiles in the one-time ARGB-sync write at controller
        startup. The default build leaves it undefined, so the standard DLL never
